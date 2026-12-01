@@ -13,7 +13,6 @@ Version 1.0.0 — supports Unreal Engine 5.8.
 3. [API](#api)
 4. [Project Settings Reference](#project-settings-reference)
 5. [Troubleshooting](#troubleshooting)
-6. [Version History](#version-history)
 
 ---
 
@@ -149,11 +148,3 @@ All warnings and errors are logged to **`LogSharedUI`** — check the Output Log
 **Back or menu keys do nothing.** No `Shared UI Input Component` on the PlayerController, no `Default Input Config`, or no rule for the current context. Under **UI Only**, Enhanced Input actions do not reach the PlayerController — use the layer's `Close Input Action` for Back.
 
 **No gamepad cursor.** The policy's `Gamepad Cursor Mode` is Disabled, or `Software Cursor Widget Class` is unset.
-
----
-
-## Version History
-
-### 1.0.0
-
-- Initial release

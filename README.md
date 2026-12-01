@@ -2,7 +2,7 @@
 
 A lightweight layered UI framework for keyboard/mouse and gamepad games: one HUD, one menu and one modal per local player, each declaring how input, cursor and focus behave while it is on screen.
 
-**Version** 1.0.0 · **Unreal Engine** 5.8 · **Platform** Win64 · **Requires** Enhanced Input
+**Version** 1.0.0 · **Unreal Engine** 5.8 · **Requires** Enhanced Input
 
 ## Features
 
@@ -12,16 +12,7 @@ A lightweight layered UI framework for keyboard/mouse and gamepad games: one HUD
 - Keyboard/mouse versus gamepad detection, down to the last input source.
 - Works for pause menus, wheels and scoreboards alike.
 
-## Installation
-
-1. Copy the `SharedUI` folder into your project's `Plugins` folder.
-2. Open the project and enable **Shared UI** in **Edit → Plugins**, then restart the editor.
-
 ## Links
 
 - [Documentation](Docs/DOCUMENTATION.md)
 - [Changelog](CHANGELOG.md)
-
----
-
-Copyright 2026 Nicolas Pauchet. All rights reserved.
