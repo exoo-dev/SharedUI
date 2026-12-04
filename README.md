@@ -2,7 +2,7 @@
 
 A lightweight layered UI framework for keyboard/mouse and gamepad games: one HUD, one menu and one modal per local player, each declaring how input, cursor and focus behave while it is on screen.
 
-**Version** 1.0.0 · **Unreal Engine** 5.8 · **Requires** Enhanced Input
+**Version** 1.0.1 · **Unreal Engine** 5.8 · **Requires** Enhanced Input
 
 ## Features
 

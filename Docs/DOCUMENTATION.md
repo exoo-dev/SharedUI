@@ -2,7 +2,7 @@
 
 **Shared UI** is a lightweight layered UI framework for keyboard/mouse and gamepad games: one HUD, one menu and one modal per local player, each declaring how input, cursor and focus behave while it is on screen.
 
-Version 1.0.0 — supports Unreal Engine 5.8.
+Version 1.0.1 — supports Unreal Engine 5.8.
 
 ---
 

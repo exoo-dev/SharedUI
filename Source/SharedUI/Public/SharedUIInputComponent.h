@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
+#include "InputCoreTypes.h"
 #include "SharedUIInputComponent.generated.h"
 
 enum class ETriggerEvent : uint8;

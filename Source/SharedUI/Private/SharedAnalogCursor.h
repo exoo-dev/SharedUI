@@ -5,6 +5,7 @@
 #include "CoreMinimal.h"
 #include "Framework/Application/AnalogCursor.h"
 #include "Types/SharedGamepadCursorMode.h"
+#include "UObject/WeakObjectPtr.h"
 
 struct FKey;
 class FSlateUser;

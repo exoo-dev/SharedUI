@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
+#include "InputCoreTypes.h"
 #include "Types/SharedInputPolicy.h"
 #include "SharedModalWidget.generated.h"
 
